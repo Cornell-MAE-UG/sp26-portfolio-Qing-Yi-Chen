@@ -3,6 +3,7 @@ layout: project
 title: MAE 4300 Ethics Final Essay
 description: MAE 4300 - Engineers and Society final essay written about a holistic analysis of the Boeing 737 MAX crisis
 technologies: [Engineering Ethics, Engineering Documentation Reading]
+image: /assets/images/ethics.jpg
 ---
 
 
