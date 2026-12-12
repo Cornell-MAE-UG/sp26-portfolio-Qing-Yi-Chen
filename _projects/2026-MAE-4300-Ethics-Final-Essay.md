@@ -9,9 +9,10 @@ image: /assets/images/ethics.jpg
 
 Here is the essay PDF for viewing: [MAE 4300 Final Essay]({{ "/assets/Ethics-Final-Essay.pdf" | relative_url }})
 
-MAE 4300 Final Essay: A Holistic Analysis of the Boeing 737 MAX Crisis
+### MAE 4300 Final Essay: A Holistic Analysis of the Boeing 737 MAX Crisis
 
-## Background
+
+### Background
 
 Between October 2018 and March 2019, two Boeing 737 MAX passenger jets crashed minutes after takeoff (Lion Air Flight 610 in Indonesia and Ethiopian Airlines Flight 302 in Ethiopia). The two disasters killed 346 people and led to the longest worldwide grounding of a commercial airliner in modern history (Herkert et al. 2957). At first, the crisis looked like a simple technical failure involving a faulty Angle of Attack (AOA) sensor and an automated flight-control system called the Maneuvering Characteristics Augmentation System (MCAS). Treating the disaster as just a software bug, however, misses the human, corporate, and regulatory forces that made the crashes possible.
 
@@ -19,7 +20,8 @@ In Guru Madhavan’s framework for engineering complexity, the 737 MAX crisis is
 
 Technology does not develop from engineering logic alone. Under the Social Construction of Technology (SCOT) framework, new designs arrive wrapped in promises that different groups interpret differently. When Boeing launched the MAX in 2011, fuel prices rose over $100 per barrel, airlines faced pressure to cut emissions, and Airbus was winning orders with its A320neo. Boeing pitched 14-20% better fuel economy, lower noise, and a shared pilot rating with the older 737 Next Generation (NG) so airlines could skip expensive simulator training. Airlines saw lower operating costs, Boeing leaders saw protected market share, regulators saw a routine derivative (a newer product that is adapted from an existing design rather than built completely from scratch) update, and pilots and passengers assumed a familiar cockpit meant equal safety. Across Lynda Bourne’s stakeholder layers, Boeing’s engineers, managers, and certification representatives were the core decision-makers. Pilots, passengers, airlines, maintenance crews, and the FAA were direct stakeholders. Victims’ families, and the public were indirect stakeholders with little power but the highest stakes. Specialized expertise created knowledge “black boxes” between these groups, leaving pilots and the public in the dark. To evaluate what went wrong, this analysis applies Heinz Luegenbiehl and Rockwell Clancy’s ten-step engineering ethics framework alongside the American Society of Mechanical Engineers (ASME) Code of Ethics and core sociotechnical concepts.
 
-## Ethical Issues, Scope, and Evidence
+
+### Ethical Issues, Scope, and Evidence
 
 Engineering ethics deals with decisions that can seriously affect people’s lives. The 737 MAX timeline raises many ethical questions such as but not limited to whether engineers should have accepted commercial limits like avoiding simulator training, whether the AOA Disagree alert should have been an optional paid add-on, whether engineers who saw dangerous simulator behavior should have blown the whistle, whether the fleet should have been grounded right after Lion Air, whether foreign regulators should have audited FAA approval, and whether tying executive pay to delivery deadlines creates unsafe incentives.
 
@@ -31,7 +33,8 @@ At the individual level, choices by engineers, technical pilots, and leaders wor
 
 At the organizational level, institutional structures drove those choices. The FAA certified the MAX as an amended type certificate derived from the 737 in 1967, focusing compliance checks on modified components rather than integrated aircraft behavior (U.S. DOT OIG 5-7, 10-14). Between 2012 and 2017, the FAA delegated up to 87% of certification plans to Boeing’s internal ODA unit (U.S. DOT OIG 27). Meanwhile, rivalry with the Airbus A320neo pushed Boeing into tight delivery schedules and customer contracts with steep penalties if simulator training became necessary (U.S. House Committee 14-16; Herkert et al. 2960). This sat atop a broader cultural shift after Boeing’s 1997 merger with McDonnell Douglas, which elevated shareholder value and cost-cutting over engineering rigor (Herkert et al. 2965-2967).
 
-## Reasonable Assumptions and Clarifying Key Terms
+
+### Reasonable Assumptions and Clarifying Key Terms
 
 Because private conversations and internal trade-offs are not fully public, reasonable assumptions help fix the gaps without crossing into speculation (Luegenbiehl and Clancy). Based on documented patterns, four assumptions are justified. First, more Boeing engineers likely spotted risks in single-sensor reliance and hidden automation than records show, but stayed quiet under schedule pressure or had warnings filtered out by management, consistent with internal surveys reporting undue production pressure on ODA staff (U.S. DOT OIG 31). Second, Boeing management likely rejected dual-sensor checks and simulator training to avoid delays and contract penalties rather than technical hurdles, shown by how quickly Boeing built a dual-sensor fix after the crashes (Herkert et al. 2964). Third, FAA reviewers likely accepted Boeing’s framing of MCAS as a minor update and focused limited agency staff elsewhere (U.S. DOT OIG 14-18). Fourth, if Lion Air and Ethiopian crews had been trained on MCAS’s repeated nose-down behavior, they would have diagnosed the fault way faster.
 
@@ -39,7 +42,8 @@ Before judging these actions, key value-laden terms must be clarified, because s
 
 Similar gaps appear around “safety,” “reasonable risk,” “accountability,” and “regulatory impartiality.” Boeing treated safety as hitting paper failure-rate targets under ideal pilot assumptions, whereas families defined safety as strong designs that didn’t have future single points of failure. Boeing labeled erroneous MCAS activation a “major” rather than “catastrophic” risk by assuming four-second pilot recovery, while families saw letting one unverified sensor override pilots without warning as reckless. Like the Grenfell Tower disaster referenced in class, checking off legacy component rules missed dangerous whole, system-level interactions. On accountability, Boeing leaned on procedural compliance and post-crash fixes, while families sought honest admission of fault and structural reform. As philosopher Margaret Urban Walker argues, trust is “reliance plus responsibility,” so when parties disagree on what acting responsibly means, trust breaks, and repairing it requires owning the harm and rebuilding standards. Finally, Boeing saw ODA delegation as a practical partnership and the FAA saw it as a budget necessity, whereas the public defined regulatory impartiality as genuine independence free from corporate influence.
 
-## Ethical Analysis and Resolutions
+
+### Ethical Analysis and Resolutions
 
 The ASME Code of Ethics sets three Fundamental Principles (advancing human welfare, serving honestly and impartially, and growing professional competence) and ten Fundamental Canons. Four canons govern the 737 MAX case: Canon 1 requires holding public safety, health, and welfare paramount. Canon 2 requires working competently. Canon 4 requires acting as faithful agents for employers while avoiding conflicts of interest. Canon 7 requires issuing objective, truthful public statements.
 
@@ -51,7 +55,8 @@ On the third issue, delegated compliance under ODA, primary stakeholders were Bo
 
 Applying these principles resolves all three questions clearly. First, Boeing’s documentation and flight-technical teams should have fully disclosed MCAS’s existence, single-sensor trigger, authority limits, and repeated-activation behavior in pilot manuals and training before service entry, even if that triggered simulator training and contract penalties. Second, Boeing’s safety and certification engineers should have required dual-AOA cross-checking, capped MCAS authority, and run full flight-test validation of repeated activations before design approval. Third, authorized ODA representatives should have refused to approve MCAS compliance findings once its expanded authority and untested pilot assumptions emerged, escalating full technical disclosures directly to the FAA.
 
-## Practical Constraints and Solutions
+
+### Practical Constraints and Solutions
 
 While those resolutions represent the ethical ideal, practical constraints heavily limited individual agency at Boeing and the FAA (Luegenbiehl and Clancy). Intense organizational pressure and job security concerns made challenging the MAX’s schedule against the Airbus A320neo a potential career-ending move. Because the FAA certified the MAX as a derivative of an older model and delegated 87% of the approval work to Boeing's ODA unit, lines of responsibility became blurred, leading engineers to mistake checking legal boxes for ethical adequacy (U.S. DOT OIG 27). Derivative certification means the FAA approved the 737 MAX as an updated version of the older 737-800 rather than as a brand-new airplane. Because of that classification, Boeing only had to prove that the significantly changed parts of the plane met modern safety standards, rather than having the entire aircraft re-evaluated from the ground up. Information isolation meant subsystem engineers often lacked full visibility into aircraft-level interactions. Boeing's hierarchical corporate culture discouraged engineers from speaking up, while global certification norms weakened personal responsibility because individuals assumed senior leaders or regulators would catch major flaws. While these constraints limit individual agency and help explain the pressures on junior engineers working in isolated, narrow groups, they do not excuse the company or its decision-makers. Engineers hold specialized knowledge the public cannot verify, so they keep a core duty to document hazards, refuse to conceal risks, and call out life-critical concerns.
 
@@ -61,11 +66,13 @@ Organizationally, aerospace firms need independent safety review boards reportin
 
 Systemically, regulators must remove conflicts of interest in the ODA program by having delegated representatives report solely to the FAA, while restoring agency funding and technical staff for independent oversight (U.S. DOT OIG 32-34). Regulators must also move from static component checklists toward adaptive “regulation fit for complexity” that mandates testing whole-system human-automation interactions and eliminating just testing single points of failure. Finally, international aviation agencies should expand independent peer audits rather than automatically accepting single-country approvals, and professional societies must back ethical codes with real tangible enforcement.
 
-## Conclusion
+
+### Conclusion
 
 The Boeing 737 MAX crisis proves that major engineering disasters are rarely caused from technical ignorance alone. They occur when hard technical trade-offs meet with soft organizational pressures and messy clashes over values. By using a hidden, single-sensor software fix to cover up a hardware limitation under an outdated derivative certification process, Boeing and the FAA let market speed and checklist compliance override overall system safety. Applying the Luegenbiehl framework and the ASME Code of Ethics highlights Walker’s view of trust as reliance plus responsibility because passengers board planes since they rely on engineers to put human life first, even when it is costly or difficult. For future mechanical engineers entering a workplace of complex, software-driven systems, the lesson is paramount. Technical skill is never enough on its own because true engineering excellence requires systems-level humility, honest communication, and the courage to put public safety above every competing constraint.
 
-## Works Cited:
+
+### Works Cited:
 
 American Society of Mechanical Engineers (ASME). *Code of Ethics of Engineers*. ASME, 2012.
 
