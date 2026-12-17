@@ -9,6 +9,8 @@ image: /assets/images/blade.png
 
 Here is the final report PDF for viewing: [MAE 4272 Final Report]({{ "/assets/MAE-4272-Final-Report.pdf" | relative_url }})
 
+Here is the presentation PDF for viewing: [MAE 4272 Presentation]({{ "/assets/MAE-4272-Presentation.pdf" | relative_url }})
+
 Press this [link](https://cornellprod-my.sharepoint.com/:x:/g/personal/qc95_cornell_edu/cQqPdm6xl05PR6LTTzPo3oqAEgUDUEDEfjiPU_UP5JznLQCTgg) for the Excel blade geometry and BEM computations
 
 #### MAE 4272 Blade Design Project: 
